@@ -1,6 +1,4 @@
 
 ***
 
-Robin Forestier
-Maxime Montandon
-Kilyan De Blasio
+_Robin Forestier | Maxime Montandon | Kilyan De Blasio_
